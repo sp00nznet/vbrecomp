@@ -9,7 +9,7 @@ This project uses [vbrecomp](https://github.com/sp00nznet/vbrecomp) to staticall
 
 ## Why Galactic Pinball?
 
-It's the third target after [Mario's Tennis](https://github.com/sp00nznet/vb-mariotennis) and [Red Alarm](https://github.com/sp00nznet/vb-redalarm), and it exercises parts of the system the first two don't:
+It's the third target after [Mario's Tennis](https://github.com/sp00nznet/vb-mariotennis) and [Red Alarm](../redalarm/), and it exercises parts of the system the first two don't:
 
 - **VSU / audio** — pinball is wall-to-wall sound effects and music, much heavier than tennis or Red Alarm
 - **Affine BG transforms** — angled playfield uses BG affine modes (different from tennis's sprite affine and Red Alarm's wireframe math)
